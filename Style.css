@@ -1,0 +1,186 @@
+body{
+    background-color: black;
+}
+header{
+    position: sticky;
+    padding: 0px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.link{
+    display: flex;
+    gap: 25px;
+    font-size: 12px;
+}
+.link a{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+}
+button{
+    color:white ;
+    background-color: #151515;
+    padding: 15px 25px;
+    border: 1px solid #292929;
+    border-radius: 10px;
+}
+button a{
+    text-decoration: none;
+    color: white;
+}
+.contact{
+    color: white;
+    font-size: 25px;
+    font-family:monospace;
+    align-items: center;
+}
+
+p{
+    font-size: 17px;
+}
+form input{
+    background-color:black;
+    color: white;
+    border: 1px solid #0D0D0D;
+    height: 40px;
+    width: 300px;
+}
+form label{
+    font-size: 20px;
+}
+form footer input{
+    height: 90px;
+}
+.head{
+    color: white;
+}
+.box-1{
+    border: 1px solid #151515;
+    height: 350px;
+    width:300px;
+    border-radius: 12px;
+    color: white;
+    margin: 20px;
+    padding: 5px 10px 15px;
+  
+}
+.xmmm{
+    color: white;
+    height: 100px;
+    width: 50px;
+    position: relative;
+    bottom: 390px;
+    left: 290px;
+}
+.box-2{
+    border: 1px solid #151515;
+    height: 350px;
+    width: 300px;
+    border-radius: 12px;
+    color: white;
+    margin: 20px;
+    padding: 5px 10px 15px;
+    position: relative;
+    left: 350px;
+    bottom: 515px;
+}
+.xooo{  
+    color: white;
+    height: 100px;
+    width: 50px;
+    position: relative;
+    bottom: 900px;
+    left: 590px;                  
+}
+.box-3{
+    border: 1px solid #151515;
+    height: 350px;
+    width: 300px;
+    border-radius: 12px;
+    color: white;
+    margin: 20px;
+    padding: 5px 10px 15px;
+    position: relative;
+    left: 700px;
+    bottom: 1020px; 
+}
+.xppp{
+    color: white;
+    height: 100px;
+    width: 50px;
+    position: relative;
+    bottom: 1400px;
+    left:990px;
+}
+
+
+
+
+.box-11{
+    color: white;
+    border: 1px solid #151515;
+    border-radius: 12px;
+    margin: 20px;
+    padding:5px 10px 15px;
+    height: 350px;
+    width: 300px;
+    position: relative;
+    bottom: 1110px;
+}
+.xlll{
+    color: white;
+    height: 100px;
+    width: 50px;
+    position: relative;
+    bottom: 1500px;
+    left: 290PX;
+}
+
+
+
+.box-12{
+    color: white;
+    border: 1px solid #151515;
+    border-radius: 12px;
+    height: 350px;
+    width: 300px;
+    padding: 5PX 15PX 10PX ;
+    position: relative;
+    bottom: 1600px;
+    left: 370px;
+    
+}
+.xccc{
+    color: white;
+    height: 90;
+    width: 50px;
+    position: relative;
+    bottom: 1970px;
+    left: 645px;
+}
+
+
+.box-13{
+    color: white;
+    border: 1px solid #151515;
+    border-radius: 12px;
+    height: 350px;
+    width:300px;
+    padding: 5px 15px 10px;
+    position: relative;
+    bottom: 2020px;
+    left: 745px;
+}
+.xddd{
+    color: white;
+    height: 90px;
+    width: 50px;
+    position: relative;
+    bottom: 2390px;
+    left: 1010px;
+}
+.heading{
+    font-size: 15px;
+    
+}
